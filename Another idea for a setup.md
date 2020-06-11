@@ -170,8 +170,6 @@ If the configuration is correct you will see some messages from orbeon during st
 
 A simple check if XForms actually work is browsing to the following URL: http://localhost:8080/orbeon/xforms-hello/ (this does not use exist in any way, the context is orbeon)
 
-## Configuring a path within the exist subdirectory for orbeon XForms filtering
-
 ## Possible downsides of this setup
 
 * The exit JVM needs to use some additional resources for the other services
