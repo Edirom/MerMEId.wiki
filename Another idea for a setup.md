@@ -1,4 +1,4 @@
-v# Another idea for a setup
+# Another idea for a setup
 
 ## Using exist as the central service and adding others as needed
 
