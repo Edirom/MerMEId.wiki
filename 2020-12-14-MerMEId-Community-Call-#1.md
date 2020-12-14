@@ -12,7 +12,7 @@ OTOH the upgrade/maintainance affects not only software but also the data model,
 
 idea: have a community call on a monthly basis to coordinate on developments
 
-* new channel #MerMEId on MEI-Slack – login/ instructions will be sent around
+* new channel #MerMEId on MEI-Slack – registration instructions will be sent around
 * Github: https://github.com/Edirom/MerMEId  
 
 ## experiences / use cases
