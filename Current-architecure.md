@@ -1,4 +1,4 @@
-# Another idea for a setup
+# Current architecture
 
 ## Using exist as the central service and adding others as needed
 
