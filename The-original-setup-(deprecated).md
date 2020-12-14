@@ -1,4 +1,6 @@
-# The Original Setup
+# The Original Setup (deprecated)
+
+**NB this page is only kept for reference; the approach described here is deprecated in favour of the [current architecture](https://github.com/Edirom/MerMEId/wiki/Current-architecture)**
 
 [MerMEId by Det-Kongelige-Bibliotek](https://github.com/Det-Kongelige-Bibliotek/MerMEId) is a svn repository containing the code for the .war files of a servlet and it depends on exist and orbeon as a second and third servlet.
 
