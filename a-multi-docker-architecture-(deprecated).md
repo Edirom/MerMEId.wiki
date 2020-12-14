@@ -1,6 +1,8 @@
-# The setup proposed in this repository
+# a multi-docker architecture approach (deprecated)
 
-See the [development branch](https://github.com/Edirom/MerMEId/tree/develop)
+**NB this page is only kept for reference; the approach described here is deprecated in favour of the [current architecture](https://github.com/Edirom/MerMEId/wiki/Current-architecture)**
+
+See the [docker-path branch](https://github.com/Edirom/MerMEId/tree/docker-path)
 
 ## Docker
 
