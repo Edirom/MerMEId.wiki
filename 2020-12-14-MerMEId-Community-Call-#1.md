@@ -14,8 +14,17 @@ OTOH the upgrade/maintainance affects not only software but also the data model,
 
 idea: have a community call on a monthly basis to coordinate on developments
 
-* new channel #MerMEId on MEI-Slack – registration instructions will be sent around
-* Github: https://github.com/Edirom/MerMEId  
+* new channel #MerMEId on [MEI-Slack](https://music-encoding.slack.com/)
+* Github: https://github.com/Edirom/MerMEId
+* Sandbox installation at https://mermeid.edirom.de
+
+## Roadmap (aka future plans)
+
+* versioning support (via [eXgit](https://github.com/dariok/eXgit)?)
+* templating 
+* modularity
+* contributor guidelines
+
 
 ## experiences / use cases
 
