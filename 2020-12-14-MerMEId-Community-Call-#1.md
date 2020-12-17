@@ -33,8 +33,9 @@ idea: have a community call on a monthly basis to coordinate on developments
 
 Peter: MerMEId is both an editor and publishing tool – would prefer to drop the publishing part – David: default publishing component is appealing for small projects. 
 
+
 ## Next meeting
 
-18/01/2021 16:30 CET
+18/01/2021 15:30 (GMT +01:00) – Zoom link is pinned in the Slack channel
 
 
