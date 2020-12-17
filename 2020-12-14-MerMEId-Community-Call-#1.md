@@ -1,10 +1,12 @@
 # 2020-12-14 MerMEId Community Call #1
 
+## Participants
+
 Peter Stadler (host), Kristina Richts, Martin Albrecht-Hohmaier, Ulrike Henny; Kevin Page, David Lewis (Oxford e-Research Center), Benjamin W. Bohl, Margarethe Støkken Bue (National Library of Norway, Oslo), Daniel Schopper, Zsófia Abraham, Clemens Gubsch, Marlene Peterlechner (ACDH-CH ÖAW, Vienna)
 
 ## Background information 
 
-maintainance and further development of original version of MerMEId has stalled due to originators having to drop out; there are running instances which need to be maintained and there's interest from new projects. Peter Stadler and the team from ÖAW have started refactoring the architecture to make deployment easier, however longer term maintainability will be a question of a community effort. Planning the first release of the MerMEId 2.0 community edition with no new features but a renewed architecture: tomcat + orbeon + existdb – now orbeonform servlet is deployed inside of existdb’s jetty. A sandbox version (which is automatically deployed from the current dev branch) is available at https://mermeid.edirom.de/ (user: `mermeid`, password: `mermeid`)
+maintainance and further development of original version of MerMEId has stalled due to originators having to drop out; there are running instances which need to be maintained and there's interest from new projects. Peter Stadler and the team from ÖAW have started refactoring the architecture to make deployment easier, however longer term maintainability will be a question of a community effort. Planning the first release of the MerMEId 2.0 community edition with no new features but a renewed architecture: replace the [original setup](https://github.com/Edirom/MerMEId/wiki/The-original-setup-(deprecated)) of tomcat + orbeon + existdb with [orbeonform servlet deployed inside of existdb’s jetty](https://github.com/Edirom/MerMEId/wiki/Current-architecture). A sandbox version (which is automatically deployed from the current dev branch) is available at https://mermeid.edirom.de/ (user: `mermeid`, password: `mermeid`)
 
 OTOH the upgrade/maintainance affects not only software but also the data model, thus the MEI metadata SIG plays an important part here.
 
