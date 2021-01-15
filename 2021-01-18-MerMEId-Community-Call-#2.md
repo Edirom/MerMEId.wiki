@@ -2,5 +2,5 @@
 
 ## Agenda
 
-* how to disable Authentication for public pages (David)
+* how to disable Authentication for public pages / cookie consent for authenticated parts (David)
 * replace *.xq page suffix with *.html (David)
