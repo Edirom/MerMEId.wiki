@@ -24,4 +24,4 @@ The second point is also to be divided into the publishing and the editing compo
 
 ## Next meeting
 
-18/01/2021 15:30 (GMT +01:00) – Zoom link is pinned in the Slack channel
+15/02/2021 15:30 (GMT +01:00) – Zoom link is pinned in the Slack channel
