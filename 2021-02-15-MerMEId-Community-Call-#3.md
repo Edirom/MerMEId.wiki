@@ -31,9 +31,9 @@ See issues [#49] and [#37]
 * Omar is working on [#48] and will file a PR soonish
 * David has begun work on customising other stuff (XSLT, CSS, HTML, Query modules, Jetty configuration)
   * remove authentication by injecting your own config file like `docker run … -v /my/own/conf/jetty.xml:/exist/etc/jetty/webapps/jetty.xml` (untested!)
-* PR 47 will be delayed until we figured out how to implement the external data directory issue
-* PR 46 assigned to Daniel 
-* issue 51: first add the facility in the XQuery controller to forward from html to xq. Other things later … Clarity is needed on how this would help for the editing component of the MerMEId
+* [PR #47] will be delayed until we figured out how to implement the external data directory issue
+* [PR #46] assigned to Daniel 
+* issue [#51]: first add the facility in the XQuery controller to forward from html to xq. Other things later … Clarity is needed on how this would help for the editing component of the MerMEId
 * need to replace/update some prose in the footer and welcome page, with links to 
   * do we need an "Impressum" (imprint) page? --> needs to be customisable for each hosting provider
   * page for "privacy policy" ?!
@@ -41,6 +41,9 @@ See issues [#49] and [#37]
   * need a ticket for that, Peter will do
 
 ### AOB
+
+none 
+
 
 ## Next meeting
 
@@ -52,3 +55,6 @@ See issues [#49] and [#37]
 [#49]: https://github.com/Edirom/MerMEId/issues/49
 [#37]: https://github.com/Edirom/MerMEId/issues/37
 [#48]: https://github.com/Edirom/MerMEId/issues/48
+[PR #47]: https://github.com/Edirom/MerMEId/pulls/47
+[PR #46]: https://github.com/Edirom/MerMEId/pulls/46
+[#51]: https://github.com/Edirom/MerMEId/issues/51
