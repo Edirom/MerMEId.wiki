@@ -17,11 +17,14 @@ The second point is also to be divided into the publishing and the editing compo
 
 * **Project specific settings**: It is desirable to overwrite various MerMEId settings, or xslt and css stylesheets with project specific code. Omar proposes a mechanism to mirror the MerMEId directory structure in a dedicated project directory whose content will override the default settings/code.
 
-* **Identifying MerMEId builds**: Omar proposes to add version number and githash to the MerMEId builds and will add a respective ticket (#48)
+* **Identifying MerMEId builds**: Omar proposes to add version number and githash to the MerMEId builds and will add a respective ticket ([#48])
 
-* **Separating data from application**: It is considered a serious issue that the current bundle of application and data will destroy all user data through an update of the MerMEId xar package (within a running eXist-db instance). Omar will add a ticket (#49) which is considered a show stopper for the next release.
+* **Separating data from application**: It is considered a serious issue that the current bundle of application and data will destroy all user data through an update of the MerMEId xar package (within a running eXist-db instance). Omar will add a ticket ([#49]) which is considered a show stopper for the next release.
 
 
 ## Next meeting
 
 15/02/2021 15:30 (GMT +01:00) – Zoom link is pinned in the Slack channel
+
+[#48]: https://github.com/Edirom/MerMEId/issues/48
+[#49]: https://github.com/Edirom/MerMEId/issues/49
