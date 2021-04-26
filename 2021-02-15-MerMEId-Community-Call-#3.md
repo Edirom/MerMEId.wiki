@@ -2,7 +2,7 @@
 
 ## Participants
 
-Omar Siam, Margrethe Støkken Bue, David Lewis, Anastasia Wawilow, Daniel Schopper, Clemens Gubsch
+Omar Siam, Margrethe Støkken Bue, David Lewis, Anastasia Wawilow, Daniel Schopper, Clemens Gubsch, Peter Stadler
 
 ## Agenda
 
