@@ -50,11 +50,11 @@ none
 15/03/2021 15:30 (GMT +01:00) – Zoom link is pinned in the Slack channel
 
 
-[PR #53]: https://github.com/Edirom/MerMEId/pulls/53
-[PR #54]: https://github.com/Edirom/MerMEId/pulls/54
+[PR #53]: https://github.com/Edirom/MerMEId/pull/53
+[PR #54]: https://github.com/Edirom/MerMEId/pull/54
 [#49]: https://github.com/Edirom/MerMEId/issues/49
 [#37]: https://github.com/Edirom/MerMEId/issues/37
 [#48]: https://github.com/Edirom/MerMEId/issues/48
-[PR #47]: https://github.com/Edirom/MerMEId/pulls/47
-[PR #46]: https://github.com/Edirom/MerMEId/pulls/46
+[PR #47]: https://github.com/Edirom/MerMEId/pull/47
+[PR #46]: https://github.com/Edirom/MerMEId/pull/46
 [#51]: https://github.com/Edirom/MerMEId/issues/51
