@@ -32,9 +32,11 @@ Daniel Jettka, David Lewis, Martin Albrecht-Hohmaier, Clemens Gubsch, Kevin Page
 
 ## Next meeting
 
-Next regular meeting would be on Monday, 05/08/2021 15:30 (GMT +02:00). 
+-Next regular meeting would be on Monday, 05/08/2021 15:30 (GMT +02:00).- 
 Yet we are investigating whether it might be possible to meet during MEC to reach out to a wider community.
 If possible, the meeting would be shifted.
+
+UPDATE: The next meeting will be held on the [MEC Un-conference day] on Thursday, 22 July 2021, 17:40-18:40 (CEST)
 
 
 [#45]: https://github.com/Edirom/MerMEId/issues/45
@@ -44,3 +46,4 @@ If possible, the meeting would be shifted.
 ["Release 2.0" Milestone]: https://github.com/Edirom/MerMEId/milestones/Release%202.0
 [#56]: https://github.com/Edirom/MerMEId/issues/56
 [#57]: https://github.com/Edirom/MerMEId/issues/57
+[MEC Un-conference day]: https://music-encoding.org/conference/2021/program/
