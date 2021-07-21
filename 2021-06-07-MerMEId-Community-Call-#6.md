@@ -32,7 +32,7 @@ Daniel Jettka, David Lewis, Martin Albrecht-Hohmaier, Clemens Gubsch, Kevin Page
 
 ## Next meeting
 
--Next regular meeting would be on Monday, 05/08/2021 15:30 (GMT +02:00).- 
+~~Next regular meeting would be on Monday, 05/08/2021 15:30 (GMT +02:00).~~ 
 Yet we are investigating whether it might be possible to meet during MEC to reach out to a wider community.
 If possible, the meeting would be shifted.
 
