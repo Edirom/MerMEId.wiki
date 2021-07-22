@@ -4,6 +4,8 @@ NB: there was no Community Call in April, so this is our fifth meeting.
 
 ## Participants
 
+Daniel Jettka, Kristian Akerhei, Kevin Page, Margrethe Støkken Bue, 
+Martin Albrecht-Hohmaier, Axel Geertinger, Clemens Gubsch, Peter Stadler
 
 
 ## Agenda
