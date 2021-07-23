@@ -2,7 +2,8 @@
 
 ## Participants
 
-Omar Siam, Margrethe Støkken Bue, David Lewis, Anastasia Wawilow, Clemens Gubsch, Peter Stadler
+Omar Siam, Margrethe Støkken Bue, David Lewis, Anastasia Wawilow, Clemens Gubsch,
+Ulrike Henny, Daniel Jettka, Martin Albrecht-Hohmaier, Daniel Röwenstrunk, Kevin Page, Peter Stadler
 
 ## Agenda
 
