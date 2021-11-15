@@ -24,7 +24,7 @@ easily build upon that. Peter already added a GitHub action
 for these tests so the branch can hopefully get merged before the next meeting.
 
 
-### MEC call for papers
+### MEC 2022 call for papers
 
 The [CfP] states that by December 10 we'll need to have something 
 registered via conftool and by December 17 the submission must be
