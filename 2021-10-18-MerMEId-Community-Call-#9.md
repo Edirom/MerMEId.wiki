@@ -5,6 +5,7 @@
 
 Daniel Jettka, Clemens Gubsch,
 Joshua Neumann, Claudio Bacciagaluppi,
+Margrethe Støkken Bue,
 Alberto Tiboni, Peter Stadler
 
 
