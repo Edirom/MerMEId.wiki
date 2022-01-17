@@ -1,6 +1,6 @@
 # Participants
-Daniel Jettka, David Lewis, , Martin Albrecht-Hohmaier, Peter Stadler, Clemens Gubsch, Omar Siam
-Margrethe Støkken Bue?
+Daniel Jettka, David Lewis, Martin Albrecht-Hohmaier, Peter Stadler, Clemens Gubsch, Omar Siam,
+(Margrethe Støkken Bue)
 
 # Agenda
 •	two events where MerMEId will be presented
