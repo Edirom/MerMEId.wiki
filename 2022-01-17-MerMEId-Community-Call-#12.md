@@ -3,12 +3,15 @@ Daniel Jettka, David Lewis, Martin Albrecht-Hohmaier, Peter Stadler, Clemens Gub
 (Margrethe Støkken Bue)
 
 # Agenda
-•	two events where MerMEId will be presented
-o	MEC
-o	DHd
-o	?
-•	new fixed items in the MerMEId (explained by Peter)
-•	some more visual improvements to come
+- two events where MerMEId will be presented
+* MEC
+* DHd
+* 	?
+
+* new fixed items in the MerMEId (explained by Peter)
+* some more visual improvements to come
+
+
 ## Open Pull requests
 •	–
 ## Open issues
