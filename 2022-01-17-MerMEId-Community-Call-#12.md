@@ -18,4 +18,4 @@ Daniel Jettka, David Lewis, Martin Albrecht-Hohmaier, Peter Stadler, Clemens Gub
 •	Log4J
 •	
 ## Next meeting
-Monday, February ??, 2022 3:30 p. m. (GMT +01:00) – Zoom link is pinned in the Slack channel
+Monday, February 14, 2022 3:30 p. m. (GMT +01:00) – Zoom link is pinned in the Slack channel
