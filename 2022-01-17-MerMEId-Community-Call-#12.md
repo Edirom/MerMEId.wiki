@@ -6,7 +6,7 @@ Daniel Jettka, David Lewis, Martin Albrecht-Hohmaier, Peter Stadler, Clemens Gub
 - two events where MerMEId will be presented
 * MEC
 * DHd
-* 	?
+* 	? 
 
 * new fixed items in the MerMEId (explained by Peter)
 * some more visual improvements to come
