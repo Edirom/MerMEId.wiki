@@ -10,7 +10,7 @@
 ## Towards release 2.0
 
 Are there other show stoppers than those listed under the [Milestone 2.0]?
-*Release during MEC would be dufte ...
+* Release during MEC would be dufte ...
 
 ## Ideas
 
