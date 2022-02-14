@@ -16,7 +16,8 @@ Are there other show stoppers than those listed under the [Milestone 2.0]?
 
 * what about introducing an icon set? related to issues [#80] and [#68]
 * transfer Slack threads to GitHub discussions ("Q&A") 
-* agreed to move topics from the slack thread to Git discussions
+* * agreed to move topics from the slack thread to Git discussions
+* * Peter transfers the existing ones, if there's a new question in slack, the one who answers copies it to "discussions – Q&A".
 
 ## Open issues
 
