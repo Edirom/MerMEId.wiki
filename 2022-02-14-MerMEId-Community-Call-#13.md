@@ -21,6 +21,7 @@ Are there other show stoppers than those listed under the [Milestone 2.0]?
 ## Open issues
 
 * can issue [#41] ("set up automated test") be closed? For now, we have implemented some frontend tests but will unlikely get to anything more in the near future …
+* yes :-)
 	
 ## Next meeting
 * 2022-03-14 3 p. m.
