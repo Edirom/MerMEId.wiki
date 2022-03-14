@@ -6,8 +6,8 @@
 
 ## brief report
 
-* Tests are currently not working. Anastasia investigates …
-* About data proctection, imprint etc.
+* latest developments
+* About privacy policy, imprint etc. #55 #56 #57
 
 ## Towards release 2.0
 
