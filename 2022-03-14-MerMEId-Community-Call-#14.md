@@ -1,18 +1,20 @@
 # Participants
 
-...
+Daniel Jettka, Joshua Neumann, Kevin Page, Omar Siam 
 
 # Agenda
 
 ## brief report
 
-* latest developments
+* latest developments: login mechanism, icons, automated testing
 * About privacy policy, imprint etc. #55 #56 #57
+  * advice from Legal Helpdesk NFDI4Culture: give information but do not try to prepare content (e.g. different situations in different countries)
 
 ## Towards release 2.0
 
 Are there other show stoppers than those listed under the [Milestone 2.0]?
 
+Maybe also add #95 to 2.0?
 
 ## Ideas
 
