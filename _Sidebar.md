@@ -1,3 +1,8 @@
+# How Tos
+
+* [Migrating from old (kb-dk) MerMEId install to the 2021 dev branch](https://github.com/Edirom/MerMEId/wiki/Migrating-from-old-(kb-dk)-MerMEId-install-to-the-2021-dev-branch)
+* [Uploading existing MEI files via eXide](https://github.com/Edirom/MerMEId/wiki/Uploading-existing-MEI-files-via-eXide)
+
 # Architecture
 
 * [Current Setup](https://github.com/Edirom/MerMEId/wiki/Current-architecture)
