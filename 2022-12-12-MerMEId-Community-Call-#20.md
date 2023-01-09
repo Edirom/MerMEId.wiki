@@ -1,4 +1,5 @@
 # Participants
+Omar Siam, Joshua Neumann, Clemens Gubsch, Matthias Richter, Severin Kolb, Daniel Jettka, Peter Stadler, Kristina Richts
 
 # Reports
 
