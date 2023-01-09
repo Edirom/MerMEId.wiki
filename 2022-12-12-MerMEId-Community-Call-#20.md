@@ -8,4 +8,4 @@ M. Guilloux, Omar Siam, Joshua Neumann, Clemens Gubsch, Matthias Richter, Severi
 * use the MMCC in January for a Brainstorming (ideas for further development)
 
 # Next meeting
-Montag, January 9, 2023 15:30 (GMT +01:00) – Zoom link is pinnen in the Slack channel
+Montag, January 9, 2023 15:30 (GMT +01:00) – Zoom link is pinned in the Slack channel
