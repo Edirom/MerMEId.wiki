@@ -1,5 +1,5 @@
 # Participants
-M. Guilloux, Omar Siam, Joshua Neumann, Clemens Gubsch, Matthias Richter, Severin Kolb, Daniel Jettka, Peter Stadler, Kristina Richts
+Fabien Guilloux, Omar Siam, Joshua Neumann, Clemens Gubsch, Matthias Richter, Severin Kolb, Daniel Jettka, Peter Stadler, Kristina Richts
 
 # Reports
 * [DFG Call for Proposals to Increase the Usability of Existing Research Software](https://www.dfg.de/foerderung/info_wissenschaft/2022/info_wissenschaft_22_85/index.html)
