@@ -8,3 +8,5 @@ PS, KR,MR, SK, JN
 * further brainstorming
 
 # Next meeting
+
+April 20th, 12:00 p.m. (UTC)
