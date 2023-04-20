@@ -9,6 +9,11 @@
 
 * Discussion about ways to convert a MerMEId catalogue into a printable version (Margrethe)
 
+
+## Open issues
+
+* https://github.com/Edirom/MerMEId/issues
+
 # Next meeting
 
 April 20th, 12:00 p.m. (UTC)
