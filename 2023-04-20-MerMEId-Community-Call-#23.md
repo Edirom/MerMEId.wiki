@@ -16,4 +16,4 @@
 
 # Next meeting
 
-April 20th, 12:00 p.m. (UTC)
+May 18th, 12:00 p.m. (UTC)?
