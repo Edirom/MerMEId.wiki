@@ -16,4 +16,4 @@
 
 # Next meeting
 
-May 18th, 12:00 p.m. (UTC)?
+May 25th, 12:00 p.m. (UTC)
