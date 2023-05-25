@@ -1,3 +1,45 @@
 # Welcome to the Edirom/MerMEId wiki!
 
-Here we want to collect information about the inner workings of MerMEId and other technical Descriptions and specifications.
+Here we want to collect information about the inner workings of MerMEId and 
+other technical Descriptions and specifications.
+
+## Community Call Minutes
+
+### 2023
+
+* [2023-05-25 – MMCC #24](https://github.com/Edirom/MerMEId/wiki/2023-05-25-MerMEId-Community-Call-%2324)
+* [2023-04-20 – MMCC #23](https://github.com/Edirom/MerMEId/wiki/2023-04-20-MerMEId-Community-Call-%2323)
+* [2023-02-13 – MMCC #22](https://github.com/Edirom/MerMEId/wiki/2023-02-13-MerMEId-Community-Call-%2322)
+* [2023-01-09 – MMCC #21](https://github.com/Edirom/MerMEId/wiki/2023-01-09-MerMEId-Community-Call-%2321)
+
+
+### 2022
+
+* [2022-12-12 – MMCC #20](https://github.com/Edirom/MerMEId/wiki/2022-12-12-MerMEId-Community-Call-%2320)
+* [2022-11-14 – MMCC #19](https://github.com/Edirom/MerMEId/wiki/2022-11-14-MerMEId-Community-Call-%2319)
+* [2022-10-17 – MMCC #18](https://github.com/Edirom/MerMEId/wiki/2022-10-17-MerMEId-Community-Call-%2318)
+* [2022-08-22 – MMCC #17](https://github.com/Edirom/MerMEId/wiki/2022-08-22-MerMEId-Community-Call-%2317)
+* [2022-06-13 – MMCC #16](https://github.com/Edirom/MerMEId/wiki/2022-06-13-MerMEId-Community-Call-%2316)
+* [2022-05-09 – MMCC #15](https://github.com/Edirom/MerMEId/wiki/2022-05-09-MerMEId-Community-Call-%2315)
+* [2022-03-14 – MMCC #14](https://github.com/Edirom/MerMEId/wiki/2022-03-14-MerMEId-Community-Call-%2314)
+* [2022-02-14 – MMCC #13](https://github.com/Edirom/MerMEId/wiki/2022-02-14-MerMEId-Community-Call-%2313)
+* [2022-01-17 – MMCC #12](https://github.com/Edirom/MerMEId/wiki/2022-01-17-MerMEId-Community-Call-%2312)
+
+
+### 2021
+
+* [2021-12-13 – MMCC #11](https://github.com/Edirom/MerMEId/wiki/2021-12-13-MerMEId-Community-Call-%2311)
+* [2021-11-15 – MMCC #10](https://github.com/Edirom/MerMEId/wiki/2021-11-15-MerMEId-Community-Call-%2310)
+* [2021-10-18 – MMCC #9](https://github.com/Edirom/MerMEId/wiki/2021-10-18-MerMEId-Community-Call-%239)
+* [2021-09-06 – MMCC #8](https://github.com/Edirom/MerMEId/wiki/2021-09-06-MerMEId-Community-Call-%238)
+* [2021-07-22 – MMCC #7](https://github.com/Edirom/MerMEId/wiki/2021-07-22-MerMEId-Community-Call-%237)
+* [2021-06-07 – MMCC #6](https://github.com/Edirom/MerMEId/wiki/2021-06-07-MerMEId-Community-Call-%236)
+* [2021-05-10 – MMCC #5](https://github.com/Edirom/MerMEId/wiki/2021-05-10-MerMEId-Community-Call-%235)
+* [2021-03-15 – MMCC #4](https://github.com/Edirom/MerMEId/wiki/2021-03-15-MerMEId-Community-Call-%234)
+* [2021-02-15 – MMCC #3](https://github.com/Edirom/MerMEId/wiki/2021-02-15-MerMEId-Community-Call-%233)
+* [2021-01-18 – MMCC #2](https://github.com/Edirom/MerMEId/wiki/2021-01-18-MerMEId-Community-Call-%232)
+
+
+### 2020
+
+* [2020-12-14 – MMCC #1](https://github.com/Edirom/MerMEId/wiki/2020-12-14-MerMEId-Community-Call-%231)
