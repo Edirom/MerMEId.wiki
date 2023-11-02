@@ -12,8 +12,9 @@
 ## Dates/Preview
 * DLfM2023, Milan: Sustainability Challenges for the MerMEId (PS/DJ)
 
-## Development / Open Issues
-https://github.com/Edirom/MerMEId/issues
+## Development/Open Issues
+* Report
+* Open issues: https://github.com/Edirom/MerMEId/issues
 
 ## Next Meeting
 Proposal: November 30th, 2 pm (MEZ, UTC+1)
