@@ -6,6 +6,7 @@
 * Report from the DLfM 2023 in Milan
 * News from the MerMEIding project
 * MerMEId Success Story for NFDI4Culture Portal
+* Report on wanhal.info (Halvor)
 * ...
 
 ## Dates/Preview
