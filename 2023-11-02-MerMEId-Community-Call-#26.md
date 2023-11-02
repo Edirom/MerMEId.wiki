@@ -11,11 +11,13 @@ Peter, Margrethe, Joshua, Matthias, Clemens, Aurelien, Halvor, Fabien, Kristina
 * Report from TEIMEC in Paderborn
 * Report from the "Marktplatz" at the Annual Conference of the Society for Music Research (Gesellschaft für Musikforschung) in Saarbrücken
 * Reports from projects
-* * Margrethe
+* * Margrethe: is working on catalogs of works, but currently has no publication options
 * * Halvor:
 * * * https://www.musikkarven.no/komponister/berlin/index.html
 * * * https://grg.uib.no/home
 * * * https://www.musikkarven.no/verkkataloger/
+* * * http://wanhal.info (coming soon), Halvor will give a short overview about his work on it during the next meeting
+* We were asked to write a success story for MerMEId which will be published on the NFDI4Culture portal: https://nfdi4culture.de/resources/use-cases.html -> Kristina will prepare a text and circulate it
 
 ## Dates/Preview
 * DLfM2023, Milan, November 10th: Sustainability Challenges for the MerMEId (PS/DJ), https://dlfm.web.ox.ac.uk/2023-programme
