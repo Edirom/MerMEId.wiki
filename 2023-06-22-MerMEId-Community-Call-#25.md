@@ -10,4 +10,4 @@
 * MerMEId Poster at TEIMEC: Thursday, September 7th
 
 ## Next Meeting
-Date is coordinated via the Slack channel
+Date is coordinated via the Slack channel (due to Summer holidays etc.)
