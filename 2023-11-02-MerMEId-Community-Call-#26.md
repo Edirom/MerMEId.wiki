@@ -12,6 +12,7 @@ Peter, Margrethe, Joshua, Matthias, Clemens, Aurelien, Halver, Fabien, Kristina
 * Reports from projects
 * * https://www.musikkarven.no/komponister/berlin/index.html
 * * https://grg.uib.no/home
+* * https://www.musikkarven.no/verkkataloger/
 
 ## Dates/Preview
 * DLfM2023, Milan, November 10th: Sustainability Challenges for the MerMEId (PS/DJ), https://dlfm.web.ox.ac.uk/2023-programme
