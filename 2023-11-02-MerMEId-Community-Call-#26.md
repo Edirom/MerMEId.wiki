@@ -2,6 +2,6 @@
 
 # Reports
 
-# Dates/Previes
+# Dates/Preview
 
 # Next Meeting
