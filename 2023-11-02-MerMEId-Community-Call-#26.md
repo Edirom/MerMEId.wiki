@@ -11,7 +11,8 @@
 * Reports from projects
 
 ## Dates/Preview
-* DLfM2023, Milan: Sustainability Challenges for the MerMEId (PS/DJ)
+* DLfM2023, Milan, November 10th: Sustainability Challenges for the MerMEId (PS/DJ), https://dlfm.web.ox.ac.uk/2023-programme
+* MerMEId Sprint: November 15th?
 
 ## Development/Open Issues
 * Report
