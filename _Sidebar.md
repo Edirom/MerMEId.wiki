@@ -16,4 +16,5 @@
 * [MMCC #23](https://github.com/Edirom/MerMEId/wiki/2023-04-20-MerMEId-Community-Call-%2323)
 * [MMCC #24](https://github.com/Edirom/MerMEId/wiki/2023-05-25-MerMEId-Community-Call-%2324)
 * [MMCC #25](https://github.com/Edirom/MerMEId/wiki/2023-06-22-MerMEId-Community-Call-%2325)
+* [MMCC #26](https://github.com/Edirom/MerMEId/wiki/2023-11-02-MerMEId-Community-Call-%2326)
 
