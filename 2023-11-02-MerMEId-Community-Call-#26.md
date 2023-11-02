@@ -1,7 +1,7 @@
 # 2023-11-02 MerMEId Community Call #26
 
 ## Participants
-Peter, Margrethe, Joshua, Matthias, Clemens, Aurelien, Halver, Fabien, Kristina
+Peter, Margrethe, Joshua, Matthias, Clemens, Aurelien, Halvor, Fabien, Kristina
 
 ## Reports
 * DFG project application for MerMEIding approved :-)
