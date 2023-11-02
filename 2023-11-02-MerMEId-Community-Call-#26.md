@@ -18,4 +18,4 @@
 * Open issues: https://github.com/Edirom/MerMEId/issues
 
 ## Next Meeting
-Proposal: November 30th, 2 pm (MEZ, UTC+1)
+Proposal: November 30th, 2 pm (MEZ, UTC+1), Zoom-Link in Slack Channel Header
