@@ -3,6 +3,7 @@
 ## Participants
 
 ## Reports
+* DFG project application for MerMEIding approved :-)
 * Report from TEIMEC in Paderborn
 * Report from the "Marktplatz" at the Annual Conference of the Society for Music Research (Gesellschaft für Musikforschung) in Saarbrücken
 
