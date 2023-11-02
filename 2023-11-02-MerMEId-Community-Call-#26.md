@@ -19,7 +19,7 @@ Peter, Margrethe, Joshua, Matthias, Clemens, Aurelien, Halvor, Fabien, Kristina
 
 ## Dates/Preview
 * DLfM2023, Milan, November 10th: Sustainability Challenges for the MerMEId (PS/DJ), https://dlfm.web.ox.ac.uk/2023-programme
-* MerMEId Sprint: November 15th?
+* MerMEId Sprint: November 15th
 
 ## Development/Open Issues
 * Report
