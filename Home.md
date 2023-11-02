@@ -7,6 +7,7 @@ other technical Descriptions and specifications.
 
 ### 2023
 
+* [2023-06-22 – MMCC #24](https://github.com/Edirom/MerMEId/wiki/2023-05-25-MerMEId-Community-Call-%2325)
 * [2023-05-25 – MMCC #24](https://github.com/Edirom/MerMEId/wiki/2023-05-25-MerMEId-Community-Call-%2324)
 * [2023-04-20 – MMCC #23](https://github.com/Edirom/MerMEId/wiki/2023-04-20-MerMEId-Community-Call-%2323)
 * [2023-02-13 – MMCC #22](https://github.com/Edirom/MerMEId/wiki/2023-02-13-MerMEId-Community-Call-%2322)
