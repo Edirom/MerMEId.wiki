@@ -5,10 +5,10 @@
 ## Reports
 * DFG project application for MerMEIding approved :-)
 * * project beginning scheduled for 1.1.2024
-* * 1.5 full-time positions
+* * 1.5 full-time positions (RSEs)
 * Report from TEIMEC in Paderborn
 * Report from the "Marktplatz" at the Annual Conference of the Society for Music Research (Gesellschaft für Musikforschung) in Saarbrücken
 
 ## Dates/Preview
-
+* DLfM2023, Milan: Sustainability Challenges for the MerMEId (PS/DJ)
 ## Next Meeting
