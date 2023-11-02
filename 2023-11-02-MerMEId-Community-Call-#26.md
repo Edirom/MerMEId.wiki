@@ -10,6 +10,7 @@ Peter, Margrethe, Joshua, Matthias, Clemens, Aurelien, Halver, Fabien, Kristina
 * Report from TEIMEC in Paderborn
 * Report from the "Marktplatz" at the Annual Conference of the Society for Music Research (Gesellschaft für Musikforschung) in Saarbrücken
 * Reports from projects
+* * https://www.musikkarven.no/komponister/berlin/index.html
 
 ## Dates/Preview
 * DLfM2023, Milan, November 10th: Sustainability Challenges for the MerMEId (PS/DJ), https://dlfm.web.ox.ac.uk/2023-programme
