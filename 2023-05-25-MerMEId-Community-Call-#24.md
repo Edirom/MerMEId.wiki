@@ -30,6 +30,10 @@ the MerMEId.
   https://dlfm.web.ox.ac.uk/
 * Kevin: there will be a dedicated challenge section "software 
   sustainability on musicological infrastructure" (if accepted)
+* Kevin: registrations for the Digital Musicology strand at the Oxford DH 
+  Summer School in July is open (and has a bit of MerMEId in!). Please 
+  spread the word!
+  https://digital.humanities.ox.ac.uk/digital-humanities-oxford-summer-school
 * Margrete: item on sources not possible [issue #152]
 * Halvor: include a section on Wanhal at the market place?
 * Halvor to present in Sweden
