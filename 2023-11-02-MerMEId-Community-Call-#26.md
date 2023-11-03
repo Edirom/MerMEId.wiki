@@ -11,7 +11,7 @@ Peter, Margrethe, Joshua, Matthias, Clemens, Aurelien, Halvor, Fabien, Kristina
 * Report from TEIMEC in Paderborn
 * Report from the "Marktplatz" at the Annual Conference of the Society for Music Research (Gesellschaft für Musikforschung) in Saarbrücken
 * Reports from projects
-* * Margrethe: is working on catalogs of works, but currently has no publication options
+* * Margrethe: is working on a work catalogue on Pauline Hall, but currently has no publication options
 * * Halvor:
 * * * https://www.musikkarven.no/komponister/berlin/index.html
 * * * https://grg.uib.no/home
