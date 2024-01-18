@@ -2,10 +2,6 @@
 
 ## Participants
 
- 
-
-## Project introduction
-* wanhal.info (Halvor)?
 
 ## Reports
 * Report from the DLfM 2023 in Milan
@@ -15,6 +11,9 @@
 * Report on the MerMEId code sprint of January 17
 * Report from Haydn-Project
 * Report from Telemann-Project (Workshop etc.)
+
+## Project introduction
+* wanhal.info (Halvor)?
 
 ## Dates/Preview
 * Participation in conferences, Workshops, etc. 
