@@ -35,4 +35,4 @@ Peter, Matthias, Roberta, Kristina, Daniel, Joshua, Carlo
 
 ## Next Meeting
 
-Thursday, ...
+Thursday, February 15, 2 pm (Zoom-Link as always available via Slack)
