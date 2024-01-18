@@ -11,13 +11,19 @@
 
 # Community Call Minutes 
 
-* [MMCC #21](https://github.com/Edirom/MerMEId/wiki/2023-01-09-MerMEId-Community-Call-%2321)
-* [MMCC #22](https://github.com/Edirom/MerMEId/wiki/2023-02-13-MerMEId-Community-Call-%2322)
-* [MMCC #23](https://github.com/Edirom/MerMEId/wiki/2023-04-20-MerMEId-Community-Call-%2323)
-* [MMCC #24](https://github.com/Edirom/MerMEId/wiki/2023-05-25-MerMEId-Community-Call-%2324)
-* [MMCC #25](https://github.com/Edirom/MerMEId/wiki/2023-06-22-MerMEId-Community-Call-%2325)
-* [MMCC #26](https://github.com/Edirom/MerMEId/wiki/2023-11-02-MerMEId-Community-Call-%2326)
-* [MMCC #27](https://github.com/Edirom/MerMEId/wiki/2023-11-30-MerMEId-Community-Call-%2327)
 * [MMCC #28](https://github.com/Edirom/MerMEId/wiki/2024-01-18-MerMEId-Community-Call-%2328)
+* [MMCC #27](https://github.com/Edirom/MerMEId/wiki/2023-11-30-MerMEId-Community-Call-%2327)
+* [MMCC #26](https://github.com/Edirom/MerMEId/wiki/2023-11-02-MerMEId-Community-Call-%2326)
+* [MMCC #25](https://github.com/Edirom/MerMEId/wiki/2023-06-22-MerMEId-Community-Call-%2325)
+* [MMCC #24](https://github.com/Edirom/MerMEId/wiki/2023-05-25-MerMEId-Community-Call-%2324)
+* [MMCC #23](https://github.com/Edirom/MerMEId/wiki/2023-04-20-MerMEId-Community-Call-%2323)
+* [MMCC #22](https://github.com/Edirom/MerMEId/wiki/2023-02-13-MerMEId-Community-Call-%2322)
+* [MMCC #21](https://github.com/Edirom/MerMEId/wiki/2023-01-09-MerMEId-Community-Call-%2321)
+
+
+
+
+
+
 
 
