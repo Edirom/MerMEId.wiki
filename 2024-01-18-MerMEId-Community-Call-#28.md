@@ -5,8 +5,6 @@ Peter, Matthias, Roberta, Kristina, Daniel, Joshua, Carlo
 
 ## Reports
 * Report from the DLfM 2023 in Milan
-** some Conversations about MerMEId, but not much
-** poster: 
 * Report from Tartini-Conference ("Improving and Sustaining MerMEId as a Tool for Scholarly Work Catalogues", at *[Giuseppe Tartini (1692-1770) European Paths, Networks, Legacy]*, Graz, 12–14 December 2023)
 * News from the MerMEIding project
 * MerMEId Success Story for NFDI4Culture Portal: nothing new
