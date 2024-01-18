@@ -23,15 +23,10 @@ Peter, Matthias, Roberta, Kristina, Daniel, Joshua, Carlo
   * [Music Encoding Conference 2024], 20.–23.5.2024, University of North 
     Texas, Denton: Deadline CfP is January 15th, 2024; workshops in person 
     only, conference probably hybrid 
-* Next MerMEId Sprint:
-  * 
 
 ## Development/Open Issues
 * Open issues: https://github.com/Edirom/MerMEId/issues (no discussion of 
   open issues during the meeting)
-
-## AOB
-* 
 
 ## Next Meeting
 
