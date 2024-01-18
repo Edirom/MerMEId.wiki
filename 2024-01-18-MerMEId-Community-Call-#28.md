@@ -15,9 +15,6 @@ Peter, Matthias, Roberta, Kristina, Daniel, Joshua, Carlo
 * Report from Haydn-Project
 * Report from Telemann-Project (Workshop etc.)
 
-## Project introduction
-* wanhal.info (Halvor)?
-
 ## Dates/Preview
 * Participation in conferences, Workshops, etc. 
   * [Music Encoding Conference 2024], 20.–23.5.2024, University of North 
