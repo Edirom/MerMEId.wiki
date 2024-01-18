@@ -1,7 +1,7 @@
 # 2024-01-18 MerMEId Community Call #28
 
 ## Participants
-
+Peter, Matthias, Roberta, Kristina, Daniel, Joshua, Carlo
 
 ## Reports
 * Report from the DLfM 2023 in Milan
