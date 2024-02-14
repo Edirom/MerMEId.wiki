@@ -8,8 +8,7 @@
 
 
 ## Development/Open Issues
-* Open issues: https://github.com/Edirom/MerMEId/issues (no discussion of 
-  open issues during the meeting)
+* Open issues: https://github.com/Edirom/MerMEId/issues
 
 ## Next Meeting
 
