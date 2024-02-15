@@ -1,5 +1,5 @@
 ## Participants
-
+Peter Stadler, Daniel Jettka, Matthias Richter, Carlo Liciulli, Peter Provaznik, Joshua Neumann, Kristina Richts-Matthaei
 
 ## Reports
 
