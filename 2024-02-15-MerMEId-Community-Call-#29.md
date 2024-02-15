@@ -1,8 +1,8 @@
 ## Participants
-Peter Stadler, Daniel Jettka, Matthias Richter, Carlo Liciulli, Peter Provaznik, Joshua Neumann, Kristina Richts-Matthaei
+Peter Stadler, Daniel Jettka, Matthias Richter, Carlo Liciulli, Peter Provaznik, Joshua Neumann, Kristina Richts-Matthaei, Severin Kolb
 
 ## Reports
-* Release Party
+* Release Party for MerMEId 2.0
 * MerMEId Workshop MEC2024
 
 ## Dates/Preview
