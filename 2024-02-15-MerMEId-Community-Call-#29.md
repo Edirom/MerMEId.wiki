@@ -3,6 +3,7 @@ Peter Stadler, Daniel Jettka, Matthias Richter, Carlo Liciulli, Peter Provaznik,
 
 ## Reports
 * Release Party
+* MerMEId Workshop MEC2024
 
 ## Dates/Preview
 
