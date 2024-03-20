@@ -12,4 +12,5 @@ Peter Stadler, Daniel Jettka, Matthias Richter, Carlo Liciulli, Peter Provaznik,
 * Open issues: https://github.com/Edirom/MerMEId/issues
 
 ## Next Meeting
+March 21st, 2024, 2 pm
 
