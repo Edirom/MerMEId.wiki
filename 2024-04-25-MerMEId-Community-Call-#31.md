@@ -5,7 +5,7 @@ Peter, Margrethe, Clemens, Joshua, Daniel, Kristina
 * Update MerMEIding project
 
 ## Dates/Preview
-* Meeting during MEC?   
+* Meeting during MEC   
 * MerMEId-Workshop MEC2024
 
 ## Development/Open Issues
