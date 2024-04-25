@@ -1,5 +1,5 @@
 ## Participants
-
+Peter, Margrethe, Clemens, Joshua, Daniel, Kristina
 
 ## Reports
 * Update MerMEIding project
