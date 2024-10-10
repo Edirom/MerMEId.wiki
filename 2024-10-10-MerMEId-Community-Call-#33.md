@@ -12,6 +12,7 @@
     * editor as a static webpage, available both in our website, and in user's website;
     * editor's data format to be RDF, with exports to XML (MEI + friends), etc.
 * MerMEId Success Story for N4C
+* Report of Haydn Digital Catalog: MerMEId Instance has been set up etc.
 
 ## Dates/Preview
 
