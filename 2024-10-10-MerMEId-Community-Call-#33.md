@@ -9,7 +9,8 @@
 * MerMEId Success Story for N4C
 
 ## Dates/Preview
-* 
+* KickOff Meeting MerMEIding?
+* Do we want to present something at MEC 2025 (Tuesday, 3 June - Friday, 6 June 2025 at City University of London, UK)
 
 ## Development/Open Issues
 * [Issue 175](https://github.com/Edirom/MerMEId/issues/175): Adaption to MEI5.0
