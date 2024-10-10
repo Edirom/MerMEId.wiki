@@ -11,6 +11,7 @@
 
 # Community Call Minutes 
 
+* [MMCC #33](https://github.com/Edirom/MerMEId/wiki/2024-10-10-MerMEId-Community-Call-%2333)
 * [MMCC #32](https://github.com/Edirom/MerMEId/wiki/2024-05-23-MerMEId-Community-Call-%2332)
 * [MMCC #31](https://github.com/Edirom/MerMEId/wiki/2024-04-25-MerMEId-Community-Call-%2331)
 * [MMCC #30](https://github.com/Edirom/MerMEId/wiki/2024-03-21-MerMEId-Community-Call-%2330)
