@@ -5,6 +5,7 @@
 * MerMEIding project
   * Team introduction
   * Report on the initial phase of the project (Initial considerations, ...)
+* Report MerMEIding presentation at the GfM-Jahrestagung in Cologne
 
 ## Dates/Preview
 * 
