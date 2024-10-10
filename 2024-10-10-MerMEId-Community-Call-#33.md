@@ -1,7 +1,7 @@
 ## Participants
 
 
-## Reports
+## Reports/Notes
 
 * MerMEIding project
   * Team introduction
@@ -12,6 +12,7 @@
     * editor as a static webpage, available both in our website, and in user's website;
     * editor's data format to be RDF, with exports to XML (MEI + friends), etc.
 * MerMEId Success Story for N4C
+* Collection of MEI files used with thematic catalogues of selected composers’ works (Carl Nielsen, Johann Adolph Scheibe, Niels Wilhelm  Gade, Johan Peter Emilius Hartmann) is now available for download at the Royal Danish Library’s research data repository: https://loar.kb.dk/handle/1902/49096
 * Report of Haydn Digital Catalog: MerMEId Instance has been set up etc.
 
 ## Dates/Preview
