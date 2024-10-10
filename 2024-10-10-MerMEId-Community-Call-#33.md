@@ -3,8 +3,8 @@
 
 ## Reports
 * MerMEIding project
-** Team introduction
-** Report on the initial phase of the project (Initial considerations, ...)
+  * Team introduction
+  * Report on the initial phase of the project (Initial considerations, ...)
 
 ## Dates/Preview
 * 
