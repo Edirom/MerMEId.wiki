@@ -8,7 +8,7 @@
   * Report on the initial phase of the project (Initial considerations, ...)
 * Report MerMEIding presentation at the GfM-Jahrestagung in Cologne
 * MerMEId Success Story for N4C
-* Thoughts about the new MerMEId:
+* Thoughts about the revised MerMEId:
   * user data storing in Git repositories - advantages: user activity log; decentralized, thus redundant, storage; versioning of data;
   * editor as a static webpage, available both in our website, and in user's website;
   * editor's data format to be RDF, with exports to XML (MEI + friends), etc.
