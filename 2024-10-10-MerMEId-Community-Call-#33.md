@@ -2,6 +2,7 @@
 
 
 ## Reports
+
 * MerMEIding project
   * Team introduction
   * Report on the initial phase of the project (Initial considerations, ...)
@@ -9,15 +10,18 @@
 * MerMEId Success Story for N4C
 
 ## Dates/Preview
+
 * KickOff Meeting MerMEIding?
-* CDMD is currently preparing an abstract for a contribution to merMEId as part of the eHumanities working group (20./21. November 2024, AdW Mainz)
+* CDMD is currently preparing an abstract for a contribution to MerMEId as part of the eHumanities working group (20./21. November 2024, AdW Mainz)
 * Do we want to present something at MEC 2025 (Tuesday, 3 June - Friday, 6 June 2025 at City University of London, UK)? Call for proposals: https://music-encoding.org/conference/2025/call/ (Deadline: December 13th)
 * or at the IAML conference 2025 in Salzburg (6 – 11 July 2025): https://www.iaml.info/call-for-papers (Deadline: December 15th)?
 
 ## Development/Open Issues
+
 * [Issue 175](https://github.com/Edirom/MerMEId/issues/175): Adaption to MEI5.0
 * Coordination of further developments with the Liszt project (Report of working meeting on October 7th)
 * Milestones
 
 ## Next Meeting
+
 Thursday, November 14th, 2 pm CEST (Suggestion)
