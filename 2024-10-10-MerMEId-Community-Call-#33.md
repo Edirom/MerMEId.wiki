@@ -17,4 +17,4 @@
 * Milestones
 
 ## Next Meeting
-Thursday, November 14th, 2 pm CEST
+Thursday, November 14th, 2 pm CEST (Suggestion)
