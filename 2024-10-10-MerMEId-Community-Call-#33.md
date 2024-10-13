@@ -1,5 +1,5 @@
 ## Participants
-Peter, Kristina, Clemens, Matthias, Annabella, Claudius, Laurent, Balázs, Kevin, David
+Peter Stadler, Kristina Richts-Matthaei, Clemens Gubsch, Matthias Richter, Annabella Schmitz, Claudius Teodorescu, Laurent Pugin, Balázs Mikusi, Kevin Page, David Lewis
 
 ## Reports/Notes
 
