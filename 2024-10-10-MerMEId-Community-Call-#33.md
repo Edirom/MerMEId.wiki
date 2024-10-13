@@ -31,4 +31,4 @@
 
 ## Next Meeting
 
-Thursday, November 14th, 4 pm CEST (Suggestion)
+Thursday, November 14th, 4 pm CEST
