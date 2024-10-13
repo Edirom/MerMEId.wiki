@@ -1,5 +1,5 @@
 ## Participants
-
+Peter, Kristina, Clemens, Matthias, Annabella, Claudius, Laurent, Balázs, Kevin, David
 
 ## Reports/Notes
 
