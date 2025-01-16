@@ -18,7 +18,7 @@
 
 ## Next Meetings
 
-Thursday, February 20th, 4 pm CEST
-Thursday, March 13th, 4 pm CEST
-Thursday, April 10th, 4 pm CEST
-Thursday, May 15th, 4 pm CEST
+* Thursday, February 20th, 4 pm CEST
+* Thursday, March 13th, 4 pm CEST
+* Thursday, April 10th, 4 pm CEST
+* Thursday, May 15th, 4 pm CEST
