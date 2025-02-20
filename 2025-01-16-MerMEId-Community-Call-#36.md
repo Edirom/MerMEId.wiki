@@ -14,8 +14,7 @@ Peter Stadler, Carlo Licciulli, Clemens Gubsch, David Lewis, Kevin Page, Frankie
 ## Dates/Preview
 
 * MerMEId Community meeting during MEC?
-* Poster on MerMEIding project at deRSE conference in Karlsruhe, February 25-27th
-
+* Poster on MerMEIding project at [deRSE conference in Karlsruhe, 25th–27th February 2025](https://events.hifis.net/event/2050/)
 ## Development/Open Issues
 
 * [Issue 175](https://github.com/Edirom/MerMEId/issues/175): Adaption to MEI5.0
