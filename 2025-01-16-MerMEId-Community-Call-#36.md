@@ -1,6 +1,6 @@
 ## Participants
 
-Peter Stadler, Carlo Licciulli, Clemens Gubsch, David Lewis, Silke Reich (Erich Korngold Werkausgabe), Kristina Richts-Matthaei
+Peter Stadler, Carlo Licciulli, Clemens Gubsch, David Lewis, Kevin Page, Frankie Perry, Silke Reich (Erich Korngold Werkausgabe), Kristina Richts-Matthaei
 
 ## Reports/Notes
 
