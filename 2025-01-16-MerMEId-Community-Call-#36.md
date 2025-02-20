@@ -9,6 +9,7 @@ Peter Stadler, Carlo Licciulli, Clemens Gubsch, David Lewis, Kevin Page, Frankie
 [Wiesenfeldt_Welche_Tonart_haetten_Sie_gern_F.A.Z._Seite32_20250108.pdf](https://github.com/user-attachments/files/18883301/Wiesenfeldt_Welche_Tonart_haetten_Sie_gern_F.A.Z._Seite32_20250108.pdf)
 
 * MerMEId Success Story: Who wants, could write a testimonial on the use of MerMEId?
+  * Digital Ways to Telemann
 
 ## Dates/Preview
 
