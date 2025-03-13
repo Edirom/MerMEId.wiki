@@ -1,5 +1,6 @@
 ## Participants
 
+Frankie Perry, Silke Reich, Kevin Page, Peter Stadler
 
 ## Reports/Notes
 
