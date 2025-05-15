@@ -1,6 +1,6 @@
 ## Participants
 
-...
+Imran Asif, David Lewis, Carlo Licciulli, Kevin Page, Frankie Perry, Annnabella Schmitz, 
 
 ## Reports/Notes
 
