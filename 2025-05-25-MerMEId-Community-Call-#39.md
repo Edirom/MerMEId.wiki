@@ -4,14 +4,22 @@ Imran Asif, David Lewis, Carlo Licciulli, Kevin Page, Frankie Perry, Annnabella 
 
 ## Reports/Notes
 
-* TISMIR special collection issue, CfP: <https://account.transactions.ismir.net/index.php/up-j-tismir/libraryFiles/downloadPublic/4> (Deadline: May 31st 2025), Link to Google Document: <https://docs.google.com/document/d/18D8L7PkQ86Q9jCkmMZJKUng44ESL_If4glg2mgbaiOk/edit?tab=t.0>
+* Imran Asif has joined the Elgar's Themes project at Oxford as a Senior Research Engineer, working on MeMEId (50% FTE). Welcome!
+
+* TISMIR special collection **deadline extended to 30/06/2025**
+* _Who is working on this and what help is needed?_
+** TISMIR special collection issue, CfP: <https://account.transactions.ismir.net/index.php/up-j-tismir/libraryFiles/downloadPublic/4>, Link to Google Document: <https://docs.google.com/document/d/18D8L7PkQ86Q9jCkmMZJKUng44ESL_If4glg2mgbaiOk/edit?tab=t.0>
+
 * Report about Work on Ontology
+
 
 ## Dates/Preview
 
 
 
 ## Development/Open Issues
+
+* [Issue 238](https://github.com/Edirom/MerMEId/issues/238): 500 error when editing
 
 * [Issue 175](https://github.com/Edirom/MerMEId/issues/175): Adaption to MEI5.0
 * Milestones
