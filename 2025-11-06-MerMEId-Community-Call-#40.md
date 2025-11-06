@@ -24,3 +24,6 @@
 ## Next Meetings
 
 * Thursday, December 11th, 3 pm MEZ (UTC + 1)
+* Thursday, January 23rd, 4 pm MEZ (UTC + 1)
+* Thursday, February 19th, 4 pm MEZ (UTC + 1)
+* Thursday, March 19th, 4 pm MEZ (UTC + 1)
