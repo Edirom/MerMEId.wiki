@@ -19,6 +19,7 @@
 ## Development/Open Issues
 
 * [Issue 283](https://github.com/Edirom/MerMEId/issues/283): Add publication status via @type in <change>
+* Telemann Zotero Solution
 * [Issue 175](https://github.com/Edirom/MerMEId/issues/175): Adaption to MEI5.0
 
 ## Next Meetings
