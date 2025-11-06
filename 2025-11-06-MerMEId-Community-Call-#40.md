@@ -4,15 +4,21 @@
 
 ## Reports/Notes
 
-* 
+* TISMIR article
+* MerMEIding Update
+* Norwegian Catalogs Update
+* Telemann Work Catalog Update
+* Haydn Work Catalog Update
+* Digital Organ Music Catalog Update
+* ... 
 
 ## Dates/Preview
 
-* 
+* Community Workshop 2026 --> we have to find a date!
 
 ## Development/Open Issues
 
-* [Issue 283]: Add publication status via @type in <change>
+* [Issue 283](https://github.com/Edirom/MerMEId/issues/283): Add publication status via @type in <change>
 * [Issue 175](https://github.com/Edirom/MerMEId/issues/175): Adaption to MEI5.0
 
 ## Next Meetings
