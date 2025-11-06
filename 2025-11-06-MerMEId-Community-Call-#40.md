@@ -1,6 +1,6 @@
 ## Participants
 
-Peter Stadler, Silke Reich, Annabella Schmitz, Kristina Richts-Matthaei
+Peter Stadler, Silke Reich, Annabella Schmitz, Kristina Richts-Matthaei, Clemens Gubsch
 
 ## Reports/Notes
 
