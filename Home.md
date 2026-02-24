@@ -5,6 +5,10 @@ other technical Descriptions and specifications.
 
 ## Community Call Minutes
 
+### 2026
+
+* [2026-02-24 – MMCC #42](https://github.com/Edirom/MerMEId/wiki/2026-02-24-MerMEId-Community-Call-%2342)
+
 ### 2025
 
 * [2025-12-11 – MMCC #41](https://github.com/Edirom/MerMEId/wiki/2025-12-11-MerMEId-Community-Call-%2341)
