@@ -1,13 +1,12 @@
 ## Participants
-
+Clemens Gubsch, Annabella Schmitz, Peter Stadler, Robert Zwick, Kristina Richts-Matthaei
 
 ## Reports/Notes
 
-* ... 
+* The goal is to switch to the new MerMEId by the end of 2026 and then archive the old MerMEId.
+* Next Steps:
 
-## Dates/Preview
 
-* 
 
 ## Development/Open Issues
 
